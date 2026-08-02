@@ -1,0 +1,10 @@
+License: CC BY-NC-SA 4.0
+
+link: https://www.kaggle.com/datasets/dhoogla/nslkdd
+
+Source: Directly from NSL-KDD public database
+
+Author: Mahbod Tavallaee
+
+Limitation & Bias: All the information is generated from network information from 1998 and 1999. Although it was updated in 2009, the original database may be outdated. 
+The bias is that it may focus more on older threats rather than what we are facing in the modern world. 
